@@ -52,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1202-smallest-string-with-swaps](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Medium/1254-number-of-closed-islands/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 | [3310-remove-methods-from-project](https://github.com/aviothicxey/DSA-LC/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/aviothicxey/DSA-LC/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 ## Binary Tree
@@ -104,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1202-smallest-string-with-swaps](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Medium/1254-number-of-closed-islands/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/aviothicxey/DSA-LC/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/aviothicxey/DSA-LC/tree/main/3310-remove-methods-from-project/) | Medium |
@@ -402,6 +404,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1020-number-of-enclaves](https://github.com/aviothicxey/DSA-LC/tree/main/1020-number-of-enclaves/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Medium/1254-number-of-closed-islands/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -597,6 +600,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0802-find-eventual-safe-states](https://github.com/aviothicxey/DSA-LC/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0997-find-the-town-judge](https://github.com/aviothicxey/DSA-LC/tree/main/0997-find-the-town-judge/) | Easy |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [1971-find-if-path-exists-in-graph](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/aviothicxey/DSA-LC/tree/main/3310-remove-methods-from-project/) | Medium |
 ## Segment Tree
