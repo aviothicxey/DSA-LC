@@ -234,6 +234,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0387-first-unique-character-in-a-string](https://github.com/aviothicxey/DSA-LC/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0394-decode-string](https://github.com/aviothicxey/DSA-LC/tree/main/0394-decode-string/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Medium/0438-find-all-anagrams-in-a-string/) | Medium |
+| [0482-license-key-formatting](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/0482-license-key-formatting/) | Easy |
 | [0500-keyboard-row](https://github.com/aviothicxey/DSA-LC/tree/main/0500-keyboard-row/) | Easy |
 | [0520-detect-capital](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/0520-detect-capital/) | Easy |
 | [0567-permutation-in-string](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Medium/0567-permutation-in-string/) | Medium |
