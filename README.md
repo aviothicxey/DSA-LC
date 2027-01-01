@@ -366,6 +366,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1140-stone-game-ii](https://github.com/aviothicxey/DSA-LC/tree/main/1140-stone-game-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Medium/1254-number-of-closed-islands/) | Medium |
+| [1354-construct-target-array-with-multiple-sums](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Hard/1354-construct-target-array-with-multiple-sums/) | Hard |
 | [1386-cinema-seat-allocation](https://github.com/aviothicxey/DSA-LC/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/aviothicxey/DSA-LC/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/aviothicxey/DSA-LC/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
@@ -601,6 +602,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/aviothicxey/DSA-LC/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Medium/0373-find-k-pairs-with-smallest-sums/) | Medium |
 | [1046-last-stone-weight](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/1046-last-stone-weight/) | Easy |
+| [1354-construct-target-array-with-multiple-sums](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Hard/1354-construct-target-array-with-multiple-sums/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Medium/2333-minimum-sum-of-squared-difference/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
