@@ -263,6 +263,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0239-sliding-window-maximum](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Hard/0239-sliding-window-maximum/) | Hard |
 | [0387-first-unique-character-in-a-string](https://github.com/aviothicxey/DSA-LC/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [2073-time-needed-to-buy-tickets](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/2073-time-needed-to-buy-tickets/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -379,6 +380,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1872-stone-game-viii](https://github.com/aviothicxey/DSA-LC/tree/main/1872-stone-game-viii/) | Hard |
 | [2029-stone-game-ix](https://github.com/aviothicxey/DSA-LC/tree/main/2029-stone-game-ix/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2073-time-needed-to-buy-tickets](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/2073-time-needed-to-buy-tickets/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Medium/2104-sum-of-subarray-ranges/) | Medium |
@@ -608,6 +610,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1441-build-an-array-with-stack-operations](https://github.com/aviothicxey/DSA-LC/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [2073-time-needed-to-buy-tickets](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/2073-time-needed-to-buy-tickets/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/aviothicxey/DSA-LC/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3612-process-string-with-special-operations-i](https://github.com/aviothicxey/DSA-LC/tree/main/3612-process-string-with-special-operations-i/) | Medium |
