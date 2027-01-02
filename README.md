@@ -126,6 +126,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0148-sort-list](https://github.com/aviothicxey/DSA-LC/tree/main/0148-sort-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/0206-reverse-linked-list/) | Easy |
 | [0705-design-hashset](https://github.com/aviothicxey/DSA-LC/tree/main/0705-design-hashset/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/0876-middle-of-the-linked-list/) | Easy |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/aviothicxey/DSA-LC/tree/main/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -138,6 +139,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0143-reorder-list](https://github.com/aviothicxey/DSA-LC/tree/main/0143-reorder-list/) | Medium |
 | [0148-sort-list](https://github.com/aviothicxey/DSA-LC/tree/main/0148-sort-list/) | Medium |
 | [0567-permutation-in-string](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Medium/0567-permutation-in-string/) | Medium |
+| [0876-middle-of-the-linked-list](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/0876-middle-of-the-linked-list/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/aviothicxey/DSA-LC/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aviothicxey/DSA-LC/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/aviothicxey/DSA-LC/tree/main/Java/Easy/3884-first-matching-character-from-both-ends/) | Easy |
